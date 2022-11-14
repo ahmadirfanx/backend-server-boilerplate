@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "devStart": "nodemon ./bin/www",
-    "start": "node ./bin/www",
+    "start": "node init && node ./bin/www",
     "lint": "eslint ."
   },
   "dependencies": {
